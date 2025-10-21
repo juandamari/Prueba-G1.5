@@ -34,13 +34,14 @@
             // 
             // buttonVolverFS
             // 
+            this.buttonVolverFS.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(165)))), ((int)(((byte)(117)))));
             this.buttonVolverFS.Location = new System.Drawing.Point(230, 210);
-            this.buttonVolverFS.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonVolverFS.Margin = new System.Windows.Forms.Padding(2);
             this.buttonVolverFS.Name = "buttonVolverFS";
             this.buttonVolverFS.Size = new System.Drawing.Size(125, 54);
             this.buttonVolverFS.TabIndex = 0;
             this.buttonVolverFS.Text = "Volver";
-            this.buttonVolverFS.UseVisualStyleBackColor = true;
+            this.buttonVolverFS.UseVisualStyleBackColor = false;
             this.buttonVolverFS.Click += new System.EventHandler(this.buttonVolverFS_Click);
             // 
             // label1
@@ -58,10 +59,11 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(147)))), ((int)(((byte)(169)))), ((int)(((byte)(117)))));
             this.ClientSize = new System.Drawing.Size(600, 366);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.buttonVolverFS);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "FormFS";
             this.Text = "FormFS";
             this.Load += new System.EventHandler(this.FormFS_Load);

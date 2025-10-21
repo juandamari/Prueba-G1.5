@@ -65,9 +65,10 @@
             // 
             // comboBoxUsuario
             // 
+            this.comboBoxUsuario.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(165)))), ((int)(((byte)(117)))));
             this.comboBoxUsuario.FormattingEnabled = true;
             this.comboBoxUsuario.Location = new System.Drawing.Point(234, 83);
-            this.comboBoxUsuario.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.comboBoxUsuario.Margin = new System.Windows.Forms.Padding(2);
             this.comboBoxUsuario.Name = "comboBoxUsuario";
             this.comboBoxUsuario.Size = new System.Drawing.Size(92, 21);
             this.comboBoxUsuario.TabIndex = 2;
@@ -75,8 +76,9 @@
             // 
             // textBoxPassword
             // 
+            this.textBoxPassword.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(165)))), ((int)(((byte)(117)))));
             this.textBoxPassword.Location = new System.Drawing.Point(234, 245);
-            this.textBoxPassword.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.textBoxPassword.Margin = new System.Windows.Forms.Padding(2);
             this.textBoxPassword.Name = "textBoxPassword";
             this.textBoxPassword.Size = new System.Drawing.Size(92, 20);
             this.textBoxPassword.TabIndex = 3;
@@ -84,35 +86,38 @@
             // 
             // buttonLogin
             // 
+            this.buttonLogin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(147)))), ((int)(((byte)(169)))), ((int)(((byte)(117)))));
             this.buttonLogin.Location = new System.Drawing.Point(252, 144);
-            this.buttonLogin.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonLogin.Margin = new System.Windows.Forms.Padding(2);
             this.buttonLogin.Name = "buttonLogin";
             this.buttonLogin.Size = new System.Drawing.Size(56, 19);
             this.buttonLogin.TabIndex = 4;
             this.buttonLogin.Text = "Iniciar Sesion";
-            this.buttonLogin.UseVisualStyleBackColor = true;
+            this.buttonLogin.UseVisualStyleBackColor = false;
             this.buttonLogin.Click += new System.EventHandler(this.buttonLogin_Click);
             // 
             // buttonSalir
             // 
-            this.buttonSalir.Location = new System.Drawing.Point(499, 337);
-            this.buttonSalir.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonSalir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(165)))), ((int)(((byte)(117)))));
+            this.buttonSalir.Location = new System.Drawing.Point(499, 328);
+            this.buttonSalir.Margin = new System.Windows.Forms.Padding(2);
             this.buttonSalir.Name = "buttonSalir";
-            this.buttonSalir.Size = new System.Drawing.Size(92, 19);
+            this.buttonSalir.Size = new System.Drawing.Size(90, 27);
             this.buttonSalir.TabIndex = 5;
             this.buttonSalir.Text = "Cerrar Sistema";
-            this.buttonSalir.UseVisualStyleBackColor = true;
+            this.buttonSalir.UseVisualStyleBackColor = false;
             this.buttonSalir.Click += new System.EventHandler(this.buttonSalir_Click);
             // 
             // btnMostrar
             // 
+            this.btnMostrar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(147)))), ((int)(((byte)(169)))), ((int)(((byte)(117)))));
             this.btnMostrar.Location = new System.Drawing.Point(199, 245);
-            this.btnMostrar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnMostrar.Margin = new System.Windows.Forms.Padding(2);
             this.btnMostrar.Name = "btnMostrar";
             this.btnMostrar.Size = new System.Drawing.Size(31, 19);
             this.btnMostrar.TabIndex = 6;
             this.btnMostrar.Text = "Ver";
-            this.btnMostrar.UseVisualStyleBackColor = true;
+            this.btnMostrar.UseVisualStyleBackColor = false;
             this.btnMostrar.Click += new System.EventHandler(this.btnMostrar_Click);
             // 
             // errorProvider1
@@ -134,6 +139,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(139)))), ((int)(((byte)(117)))));
             this.ClientSize = new System.Drawing.Size(600, 366);
             this.Controls.Add(this.linkRestablecer);
             this.Controls.Add(this.btnMostrar);
@@ -143,7 +149,7 @@
             this.Controls.Add(this.comboBoxUsuario);
             this.Controls.Add(this.labelPassword);
             this.Controls.Add(this.labelUsuario);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "FormLogin";
             this.Text = "FormLogin";
             this.Load += new System.EventHandler(this.FormLogin_Load);

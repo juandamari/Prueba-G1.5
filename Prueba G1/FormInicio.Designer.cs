@@ -37,28 +37,33 @@
             // 
             // buttonInicio
             // 
+            this.buttonInicio.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(147)))), ((int)(((byte)(169)))), ((int)(((byte)(117)))));
             this.buttonInicio.Location = new System.Drawing.Point(202, 278);
-            this.buttonInicio.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonInicio.Margin = new System.Windows.Forms.Padding(2);
             this.buttonInicio.Name = "buttonInicio";
             this.buttonInicio.Size = new System.Drawing.Size(196, 41);
             this.buttonInicio.TabIndex = 0;
             this.buttonInicio.Text = "Iniciar Sistema";
-            this.buttonInicio.UseVisualStyleBackColor = true;
+            this.buttonInicio.UseVisualStyleBackColor = false;
             this.buttonInicio.Click += new System.EventHandler(this.button1_Click);
             // 
             // buttonSalir
             // 
-            this.buttonSalir.Location = new System.Drawing.Point(498, 337);
-            this.buttonSalir.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonSalir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(165)))), ((int)(((byte)(117)))));
+            this.buttonSalir.Location = new System.Drawing.Point(487, 332);
+            this.buttonSalir.Margin = new System.Windows.Forms.Padding(2);
             this.buttonSalir.Name = "buttonSalir";
-            this.buttonSalir.Size = new System.Drawing.Size(93, 19);
+            this.buttonSalir.Size = new System.Drawing.Size(102, 23);
             this.buttonSalir.TabIndex = 1;
             this.buttonSalir.Text = "Cerrar Sistema";
-            this.buttonSalir.UseVisualStyleBackColor = true;
+            this.buttonSalir.TextAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.buttonSalir.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.buttonSalir.UseVisualStyleBackColor = false;
             this.buttonSalir.Click += new System.EventHandler(this.buttonSalir_Click);
             // 
             // pictureBox1
             // 
+            this.pictureBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(1)))), ((int)(((byte)(178)))), ((int)(((byte)(211)))));
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
             this.pictureBox1.Location = new System.Drawing.Point(151, 12);
             this.pictureBox1.Name = "pictureBox1";
@@ -71,11 +76,12 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(139)))), ((int)(((byte)(117)))));
             this.ClientSize = new System.Drawing.Size(600, 366);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.buttonSalir);
             this.Controls.Add(this.buttonInicio);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "FormInicio";
             this.Text = "FormInicio";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
